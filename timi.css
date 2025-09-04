@@ -1,0 +1,76 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: hsl(217, 54%, 11%);
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 290px;
+    background-color: hsl(216, 50%, 16%);
+    border: 1px solid hsl(216, 50%, 16%);;
+    border-radius: 10px;
+    min-height: 70vh;
+    height: 480px;
+}
+.equilibrium{
+    color: hsl(0, 0%, 100%);
+    /* position: relative;
+    right: 40px;
+    top: 15px; */
+    margin-right: 90px;
+    margin-bottom: 15px;
+}
+.timi{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px ;
+    border-radius: 10px;
+}
+.our{
+    color: hsl(215, 51%, 70%);
+    margin-right: 150px;
+}
+.eth{
+    color: hsl(178, 100%, 50%);
+    margin-right: 170px;
+    position: relative;
+    top: 20px;
+}
+.day{
+    color: hsl(215, 51%, 70%);
+    margin-right: -120px;
+}
+.avatar{
+    border: 1px solid white;
+    border-radius: 50px;
+    position: relative;
+    top: 8px;
+    right: 10px; 
+}
+.off{
+    color: hsl(215, 51%, 70%);
+}
+.jules{
+    color: white;
+}
+.terms{
+    position: relative;
+    top: 25px;
+    right: 30px;
+    border-top: 1px solid hsl(215, 51%, 70%);
+    justify-content: space-between;
+}
+.info{
+    /* margin-bottom: 70px; */
+}
